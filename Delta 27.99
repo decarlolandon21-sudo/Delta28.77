@@ -1,0 +1,49 @@
+# Delta27.99 pc 
+New delta skibidi tect I hope you like it
+
+-- DELTA EXECUTOR ULTIMATE V99
+-- ADVANCED CONTROL PANEL
+
+local VERSION = "V99.0"
+local PRICE = "$27.99"
+
+print("========================================")
+print("          DELTA EXECUTOR")
+print("========================================")
+print("VERSION: " .. VERSION)
+print("PRICE: " .. PRICE)
+print("STATUS: PREMIUM")
+print("----------------------------------------")
+
+task.wait(1)
+print("[+] Initializing system...")
+task.wait(1)
+print("[+] Loading premium modules...")
+task.wait(1)
+print("[+] Connecting to server...")
+task.wait(1)
+print("[+] Scanning system...")
+task.wait(1)
+print("[+] Loading security interface...")
+task.wait(1)
+print("[+] Checking premium license...")
+task.wait(1)
+print("[+] License price: " .. PRICE)
+task.wait(1)
+print("[+] Activating control panel...")
+task.wait(1)
+print("[+] Loading advanced settings...")
+task.wait(1)
+
+for i = 1, 100 do
+    print("SYSTEM LOADING: " .. i .. "%")
+    task.wait(0.03)
+end
+
+print("----------------------------------------")
+print("       PREMIUM ACCESS ACTIVATED")
+print("       PRICE: " .. PRICE)
+print("       STATUS: COMPLETE")
+print("----------------------------------------")
+print("          DELTA EXECUTOR V99")
+print("========================================")
